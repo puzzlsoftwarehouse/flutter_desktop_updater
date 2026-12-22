@@ -1,3 +1,8 @@
+## 1.5.8
+
+* `desktop_updater:release` uses `--build-name` / `--build-number` instead of
+  `--dart-define FLUTTER_BUILD_*` (required for Flutter 3.50+).
+
 ## 1.3.0
 * Revert fix macOS issues, sorry for the inconvenience, do not use 1.2.0 for macOS
 

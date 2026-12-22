@@ -56,14 +56,13 @@ Future<void> main(List<String> args) async {
     exit(1);
   }
 
+  // Flutter 3.50+ reserves FLUTTER_BUILD_*; use --build-name/--build-number instead.
   final buildCommand = <String>[
     flutterBinPath,
     "build",
     platform,
-    "--dart-define",
-    "FLUTTER_BUILD_NAME=$buildName",
-    "--dart-define",
-    "FLUTTER_BUILD_NUMBER=$buildNumber",
+    "--build-name=$buildName",
+    if (buildNumber != null) "--build-number=$buildNumber",
     ...extraArgs,
   ];
 
